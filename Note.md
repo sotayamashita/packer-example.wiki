@@ -29,16 +29,16 @@ Hashicorp ではいくつもの便利なツールを提供しているので Pac
 * Serf は
 
 
-## 全体の構成
+## Packer 構成
 
-```
+```diff
 Application Code  
-     ⇩       　　       ┏━ Builders
-  ┏ 　　Build w/ Packer ┣━ Provisioners
-  ┃ 　　　　⇩   　　　　 ┗━ Post-processors
-Atlas 　Artifact  
-  ┃ 　　　　⇩  
-  ┗ 　　Deployment w/ Terraform   
++     ⇩       　　       ┏━ Builders
++  ┏ 　　Build w/ Packer ╋━ Provisioners
++  ┃ 　　　　⇩   　　　　 ┗━ Post-processors
+ Atlas 　Artifact  
+   ┃ 　　　　⇩  
+   ┗ 　　Deployment w/ Terraform   
      ⇩  
 Application w/ Consul
 ```
