@@ -18,9 +18,9 @@ Application w/ Consul
 
 Hashicorp ではいくつもの便利なツールを提供しているので Packer を使うついでにそれぞれの相関関係を調べてみました。おそらく Packer のみで使うよりもその他のツールと共に使うことでより優れた環境を作れると思います。
 
-**<span id='atlas'>[Atlas](https://atlas.hashicorp.com/session)</span>** は [Packer](#packer) や [Terraform](#terraform)、[Consul](#consul) をまとめてアプリケーションをバージョン、監視しやすい、再利用しやすいプロセスを提供する。
+**[Atlas](https://atlas.hashicorp.com/session)** は Packer や Terraform、Consul をまとめてアプリケーションをバージョン、監視しやすい、再利用しやすいプロセスを提供する。
 
-**<span id="packer">[Packer](https://www.packer.io/)</span>** は AMI や Docker Container のようなイメージを作ることができるツール。
+**[Packer](https://www.packer.io/)** は AMI や Docker Container のようなイメージを作ることができるツール。
 
 * atlas は Hasicop 唯一のオープンソースではないプロダクト、Packer、Terraform, Consul をまとめてアプリケーションをバージョンなどを指定してコラボーレーションを促すもの。
 * Packer は イメージを作ってデプロイできる arifacts を作る。AMI,　Docker Container など
