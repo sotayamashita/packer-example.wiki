@@ -1,3 +1,1 @@
-### Want to contribute to this Wiki?
-
-[Clone it and send a pull request.](github-mac://openRepo/https://github.com/sotayamashita/bdash.wiki)
+**Questions or need help?** [Open an Issue](https://github.com/sotayamashita/packer-example/issues/new?labels=wiki) !
