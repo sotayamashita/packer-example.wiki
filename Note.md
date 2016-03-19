@@ -31,7 +31,17 @@ Hashicorp ではいくつもの便利なツールを提供しているので Pac
 
 ## 全体の構成
 
-
+```
+Application Code  
+     ⇩       　　       ┏━ Builders
+  ┏ 　　Build w/ Packer ┣━ Provisioners
+  ┃ 　　　　⇩   　　　　 ┗━ Post-processors
+Atlas 　Artifact  
+  ┃ 　　　　⇩  
+  ┗ 　　Deployment w/ Terraform   
+     ⇩  
+Application w/ Consul
+```
 
 ## Serverspec を使ってテスト
 
