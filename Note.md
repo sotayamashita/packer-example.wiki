@@ -2,7 +2,22 @@
 
 Build, test and automate server image creation.
 
-## Hashicorp のサービス相関図
+## HashiCorp のツール相関図
+
+Application Code
+     ⇩  
+  ┏     Build w/ Packer    
+  ┃       ⇩  
+Atlas 　Artifact  
+  ┃       ⇩  
+  ┗ 　　Deployment     
+     ⇩  
+Application
+
+Hashicorp ではいくつもの便利なツールを提供しているので Packer を使うついでにそれぞれの相関関係を調べてみました。おそらく Packer のみで使うよりもその他のツールと共に使うことでより優れた環境を作れると思います。
+
+**<span id='atlas'>[Atlas](https://atlas.hashicorp.com/session)</span>** は [Packer](#packer) や [Terraform](#terraform)、[Consul](#consul) をまとめてアプリケーションをバージョン、監視しやすい、再利用しやすいプロセスを提供する。
+
 
 * atlas は Hasicop 唯一のオープンソースではないプロダクト、Packer、Terraform, Consul をまとめてアプリケーションをバージョンなどを指定してコラボーレーションを促すもの。
 * Packer は イメージを作ってデプロイできる arifacts を作る。AMI,　Docker Container など
