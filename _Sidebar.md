@@ -2,7 +2,7 @@
 
 <sub><strong>DOCUMENTS</strong></sub>
 
-+ :yum: [[Troubleshooting]]
++ :yum: [[Possible errors]]
 
 <sub><strong>ARCHIVES</strong></sub>
 
