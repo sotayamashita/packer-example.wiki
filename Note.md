@@ -20,6 +20,7 @@ Hashicorp ではいくつもの便利なツールを提供しているので Pac
 
 **<span id='atlas'>[Atlas](https://atlas.hashicorp.com/session)</span>** は [Packer](#packer) や [Terraform](#terraform)、[Consul](#consul) をまとめてアプリケーションをバージョン、監視しやすい、再利用しやすいプロセスを提供する。
 
+**<span id="packer">[Packer](https://www.packer.io/)</span>** は AMI や Docker Container のようなイメージを作ることができるツール。
 
 * atlas は Hasicop 唯一のオープンソースではないプロダクト、Packer、Terraform, Consul をまとめてアプリケーションをバージョンなどを指定してコラボーレーションを促すもの。
 * Packer は イメージを作ってデプロイできる arifacts を作る。AMI,　Docker Container など
