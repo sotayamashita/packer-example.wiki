@@ -4,15 +4,15 @@ Build, test and automate server image creation.
 
 ## HashiCorp のツール相関図
 
-Application Code
+Application Code  
      ⇩  
-  ┏     Build w/ Packer    
-  ┃       ⇩  
+  ┏ 　　Build w/ Packer    
+  ┃ 　　　　⇩  
 Atlas 　Artifact  
-  ┃       ⇩  
-  ┗ 　　Deployment     
+  ┃ 　　　　⇩  
+  ┗ 　　Deployment w/ Terraform   
      ⇩  
-Application
+Application w/ Consul
 
 Hashicorp ではいくつもの便利なツールを提供しているので Packer を使うついでにそれぞれの相関関係を調べてみました。おそらく Packer のみで使うよりもその他のツールと共に使うことでより優れた環境を作れると思います。
 
